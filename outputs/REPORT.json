@@ -1,0 +1,81 @@
+{
+  "n_terms_lexicon": 10219,
+  "S_L": -0.0428190235485303,
+  "S_R": 0.0452435799931806,
+  "center": null,
+  "halfspan": null,
+  "top_pos": [
+    {
+      "word": "desarrol",
+      "score": 0.9842157855765296
+    },
+    {
+      "word": "segundos",
+      "score": 0.9833398169916951
+    },
+    {
+      "word": "terroristas",
+      "score": 0.9758323041497564
+    },
+    {
+      "word": "trabajemos",
+      "score": 0.9737918497197394
+    },
+    {
+      "word": "droga",
+      "score": 0.9728024887271934
+    }
+  ],
+  "top_neg": [
+    {
+      "word": "alberto",
+      "score": -0.9895643805056976
+    },
+    {
+      "word": "ricos",
+      "score": -0.96784633399553
+    },
+    {
+      "word": "diversidades",
+      "score": -0.966250481142749
+    },
+    {
+      "word": "bachelet",
+      "score": -0.9659293730591296
+    },
+    {
+      "word": "democratización",
+      "score": -0.9621733018880056
+    }
+  ],
+  "docs": [
+    {
+      "doc": "Jara_2025.txt",
+      "ideo_rescaled": -0.0912582629550805,
+      "matched_tokens": 6198,
+      "coverage": 0.2530415611986609,
+      "flag_low_coverage": false
+    },
+    {
+      "doc": "Programa_Gobierno_Artes.txt",
+      "ideo_rescaled": -0.3841182805798577,
+      "matched_tokens": 583,
+      "coverage": 0.2395234182415776,
+      "flag_low_coverage": false
+    },
+    {
+      "doc": "Programa_Gobierno_Kaiser.txt",
+      "ideo_rescaled": 0.2190471521727184,
+      "matched_tokens": 22632,
+      "coverage": 0.2787398083602236,
+      "flag_low_coverage": false
+    },
+    {
+      "doc": "Programa_Gobierno_Matthei.txt",
+      "ideo_rescaled": 0.13476381088575,
+      "matched_tokens": 4922,
+      "coverage": 0.2659390533823211,
+      "flag_low_coverage": false
+    }
+  ]
+}

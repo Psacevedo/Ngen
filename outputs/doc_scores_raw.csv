@@ -1,0 +1,5 @@
+doc,ideo_score,matched_tokens,coverage,flag_low_coverage,total_tokens
+Jara_2025.txt,-0.0041288505200469516,6198,0.2530415611986609,False,24494
+Programa_Gobierno_Artes.txt,-0.017378886154257825,583,0.23952341824157766,False,2434
+Programa_Gobierno_Kaiser.txt,0.009910477351604845,22632,0.27873980836022366,False,81194
+Programa_Gobierno_Matthei.txt,0.006097197257995307,4922,0.26593905338232116,False,18508

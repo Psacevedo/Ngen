@@ -1,0 +1,25 @@
+{
+  "corpus": "Programas",
+  "method": "wordscores",
+  "min_df": 10,
+  "max_df_prop": 0.02,
+  "min_doc_prop": 0.005,
+  "max_doc_prop": 0.8,
+  "stop_policy": "C:\\Users\\Pacev\\OneDrive - Universidad Católica de Chile\\Escritorio\\Demo\\stop_policy_minimal.txt",
+  "N_L": 2463897,
+  "N_R": 317796,
+  "D_L": 11,
+  "D_R": 11,
+  "token_pattern": "[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9\\-]+",
+  "removal_pct": {
+    "removed_stop_policy": 0.10510642025050364,
+    "removed_min_length": 7.620215468161513,
+    "removed_no_letter": 0.0,
+    "removed_all_same": 0.0,
+    "removed_symbols_only": 14.980584508481504,
+    "removed_no_vowel": 0.014598113923681062,
+    "removed_min_doc_prop": 0.0,
+    "removed_max_doc_prop": 1.5328019619865114,
+    "accepted": 29.83562523721935
+  }
+}

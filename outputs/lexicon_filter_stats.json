@@ -1,0 +1,12 @@
+{
+  "total_vocab": 34251,
+  "removed_stop_policy": 36,
+  "removed_min_length": 2610,
+  "removed_no_letter": 0,
+  "removed_all_same": 0,
+  "removed_symbols_only": 5131,
+  "removed_no_vowel": 5,
+  "removed_min_doc_prop": 0,
+  "removed_max_doc_prop": 525,
+  "accepted": 10219
+}
